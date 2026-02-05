@@ -1,0 +1,74 @@
+/* Style umum*/
+body {
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Judul */
+#title {
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    height: auto;
+    text-transform: uppercase;
+}
+
+/* Paragraf pembuka*/
+.intro {
+    margin: 20px 0;
+    padding: 10px;
+    background-color: white;
+    color: #333;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* List Identitas*/
+.indentity {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 8px;
+}
+ 
+/* Warna Khusus*/
+.red {
+    color: red;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.brown{
+    color: brown;
+    font-style: italic;
+}
+
+/* section cita-cita*/
+.content {
+    background-color: #e9ecef;
+    padding: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+#future{
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+    color: #000;
+}
+/* Artikel*/
+.yellow{
+     background-color: yellow;
+    padding: 10px;
+    margin: 10px auto;
+    width: 50%;
+    height: auto;
+    text-align: center;
+    font-size: 16px;
+} 
